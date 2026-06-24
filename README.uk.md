@@ -30,7 +30,7 @@
 
 #### 1. Клонувати репозиторій
 ```
-git clone https://github.com/SofiiaTokarchuk/SocialNetwork.git
+git clone https://github.com/rainofpain/Social-Network.git
 ```
 
 #### 2. Створити віртуальне оточення `venv` за версії Python 3.12 та активувати його
